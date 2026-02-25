@@ -1,0 +1,28 @@
+[2025-06-08 16:01:50] [asertdf] [TokenExchange] wymieniono 4920 zł za 41 żetonów
+[2025-06-08 16:02:01] [asertdf] [SlotMachine] wydano 1 żetonów
+[2025-06-08 16:02:21] [asertdf] [Roulette] zarobiono 4 żetonów
+[2025-06-08 16:04:53] [asertdf] [DiceGame] wydano 2 żetonów
+[2025-06-08 16:05:00] [asertdf] [DiceGame] wydano 2 żetonów
+[2025-06-08 16:05:04] [asertdf] [DiceGame] wydano 2 żetonów
+[2025-06-08 16:05:08] [asertdf] [DiceGame] zarobiono 4 żetonów
+[2025-06-08 16:05:29] [asertdf] [TokenExchange] wymieniono 40 żetonów za 4800 zł
+[2025-06-08 16:05:41] [asertdf] [TokenExchange] wymieniono 4800 zł za 40 żetonów
+[2025-06-08 16:06:02] [asertdf] [TokenExchange] wymieniono 40 żetonów za 4800 zł
+[2025-11-05 15:31:52] [test] [TokenExchange] wymieniono 4920 zł za 41 żetonów
+[2025-11-05 15:32:03] [test] [Roulette] wydano 2 żetonów
+[2025-11-05 15:32:11] [test] [Roulette] wydano 2 żetonów
+[2025-11-05 15:32:18] [test] [Roulette] zarobiono 4 żetonów
+[2025-11-05 15:32:25] [test] [Roulette] wydano 2 żetonów
+[2025-11-05 15:32:33] [test] [Roulette] wydano 5 żetonów
+[2025-11-05 15:32:43] [test] [Roulette] wydano 2 żetonów
+[2025-11-05 15:32:51] [test] [Roulette] zarobiono 20 żetonów
+[2025-11-05 15:32:59] [test] [Roulette] wydano 10 żetonów
+[2025-11-05 15:33:08] [test] [DiceGame] wydano 1 żetonów
+[2025-11-05 15:33:16] [test] [SlotMachine] wydano 2 żetonów
+[2025-11-05 15:33:20] [test] [SlotMachine] wydano 2 żetonów
+[2025-11-05 15:33:25] [test] [SlotMachine] wydano 2 żetonów
+[2025-11-05 15:33:32] [test] [Roulette] wydano 2 żetonów
+[2025-11-05 15:33:41] [test] [Roulette] wydano 1 żetonów
+[2025-11-05 15:33:48] [test] [Roulette] wydano 10 żetonów
+[2025-11-05 15:33:55] [test] [Roulette] zarobiono 20 żetonów
+[2025-11-05 15:34:03] [test] [Roulette] wydano 20 żetonów
